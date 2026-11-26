@@ -1,0 +1,29 @@
+{
+  "name": "com.logiccuteguy.streamdata",
+  "displayName": "StreamData - Web Texture Streaming",
+  "version": "0.0.1",
+  "unity": "2022.3",
+  "description": "Streams a VRChat world's textures and lightmaps from the web after it loads, so the world ships only small fallbacks. Packs small textures into atlas pages (one download per page), loads nearest first, unloads far ones, and publishes the data to GitHub Pages or your own host on build. Extensible: other packages stream their own data through it (OpenWorld's Block layout).",
+  "keywords": [
+    "streaming",
+    "textures",
+    "vrchat",
+    "udonsharp",
+    "web"
+  ],
+  "author": {
+    "name": "LogicCuteGuy",
+    "url": "https://github.com/LogicCuteGuy"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "vpmDependencies": {
+    "com.vrchat.worlds": "3.x.x >=3.10.5"
+  },
+  "documentationUrl": "https://docs.logiccuteguy.com/unity-vrc/streamdata/intro",
+  "licensesUrl": "https://github.com/LogicCuteGuy/StreamData/blob/main/LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LogicCuteGuy/StreamData.git"
+  }
+}

@@ -1,0 +1,28 @@
+{
+    "name": "LogicCuteGuy.StreamData.Editor",
+    "rootNamespace": "LogicCuteGuy.StreamData.Editor",
+    "references": [
+        "LogicCuteGuy.StreamData.Udon",
+        "UdonSharp.Editor",
+        "UdonSharp.Runtime",
+        "VRC.Udon",
+        "VRC.Udon.Editor",
+        "VRC.SDKBase",
+        "VRC.SDK3",
+        "VRC.SDKBase.Editor",
+        "VRC.SDK3.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "VRC_SDK_VRCSDK3"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
